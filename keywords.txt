@@ -1,0 +1,29 @@
+#######################################
+# Syntax Coloring Map for TMCS1108A4B
+#######################################
+
+#######################################
+# Datatypes (KEYWORD1)
+#######################################
+
+TMCS1108A4B	KEYWORD1
+
+#######################################
+# Methods and Functions (KEYWORD2)
+#######################################
+
+begin	KEYWORD2
+calibrate	KEYWORD2
+readCurrent	KEYWORD2
+readCurrentAvg	KEYWORD2
+readCurrentRMS	KEYWORD2
+readCurrentPeak	KEYWORD2
+readRawADC	KEYWORD2
+readVoltage	KEYWORD2
+setZeroOffset	KEYWORD2
+getZeroOffset	KEYWORD2
+getSensitivity	KEYWORD2
+
+#######################################
+# Constants (LITERAL1)
+#######################################
